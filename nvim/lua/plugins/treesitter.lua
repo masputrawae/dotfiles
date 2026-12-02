@@ -26,6 +26,7 @@ return {
 			"sql",
 			"go",
 			"gotmpl",
+			"svelte",
 			"make",
 		}
 

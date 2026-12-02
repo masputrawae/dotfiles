@@ -2,18 +2,15 @@ return {
 	filetypes = { "go", "gomod", "gowork" },
 	settings = {
 		gopls = {
-			--[[
-      hints = {
-        rangeVariableTypes = true,
-        parameterNames = true,
-        constantValues = true,
-        assignVariableTypes = true,
-        compositeLiteralFields = true,
-        compositeLiteralTypes = true,
-        functionTypeParameters = true,
-      },
-      ]]
-			--
+			hints = {
+				rangeVariableTypes = false,
+				parameterNames = false,
+				constantValues = false,
+				assignVariableTypes = false,
+				compositeLiteralFields = false,
+				compositeLiteralTypes = false,
+				functionTypeParameters = false,
+			},
 			codelenses = {
 				references = true,
 				implementations = true,

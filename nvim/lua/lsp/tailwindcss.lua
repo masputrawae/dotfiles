@@ -56,6 +56,7 @@ return {
 		"vue",
 		"svelte",
 		"templ",
+		"go",
 	},
 	settings = {
 		tailwindCSS = {
@@ -76,12 +77,18 @@ return {
 				"classList",
 				"ngClass",
 			},
+			experimental = {
+				classRegex = {
+					[[(?:\.Class|Class\(|,)\s*"([^"]*)"]],
+				},
+			},
 			includeLanguages = {
 				eelixir = "html-eex",
 				eruby = "erb",
 				templ = "html",
 				htmlangular = "html",
 				gotmpl = "html",
+				go = "html",
 			},
 		},
 	},
