@@ -28,6 +28,7 @@ return {
 			"gotmpl",
 			"svelte",
 			"make",
+			"templ",
 		}
 
 		-- Install otomatis jika belum ada

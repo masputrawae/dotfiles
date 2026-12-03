@@ -5,5 +5,6 @@ vim.filetype.add({
 		tmpl = "gotmpl",
 		gotmpl = "gotmpl",
 		html = "gotmpl",
+		templ = "templ",
 	},
 })

@@ -9,6 +9,7 @@ return {
 		vim.lsp.config("svelte", require("lsp.svelte"))
 		vim.lsp.config("htmx", require("lsp.htmx"))
 		vim.lsp.config("html", require("lsp.html"))
+		vim.lsp.config("templ", require("lsp.templ"))
 		vim.lsp.config("emmet_language_server", require("lsp.emmet_language_server"))
 		vim.lsp.config("tailwindcss", require("lsp.tailwindcss"))
 
@@ -19,6 +20,7 @@ return {
 		vim.lsp.enable("svelte")
 		vim.lsp.enable("htmx")
 		vim.lsp.enable("html")
+		vim.lsp.enable("templ")
 		vim.lsp.enable("emmet_language_server")
 		vim.lsp.enable("tailwindcss")
 
