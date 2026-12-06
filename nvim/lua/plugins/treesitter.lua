@@ -3,6 +3,7 @@ return {
 	branch = "main",
 	lazy = false,
 	build = ":TSUpdate",
+
 	config = function()
 		-- 1. Setup parser yang otomatis terinstall
 		require("nvim-treesitter.install").update({ with_sync = true })
