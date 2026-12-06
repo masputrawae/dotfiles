@@ -56,7 +56,6 @@ return {
 		"vue",
 		"svelte",
 		"templ",
-		"go",
 	},
 	settings = {
 		tailwindCSS = {
@@ -79,7 +78,13 @@ return {
 			},
 			experimental = {
 				classRegex = {
-					[[(?:\.Class|Class\(|,)\s*"([^"]*)"]],
+					-- this.classList.add("...")
+					[[\.classList\.add\s*\(\s*["'`]([^"'`]*)["'`]\s*\)]],
+
+					-- this.classList.toggle("...", ...)
+					[[\.classList\.toggle\s*\(\s*["'`]([^"'`]*)["'`]\s*(?:,\s*[^)]*)?\)]],
+
+					-- Tambahkan pola khusus proyek di sini bila perlu.
 				},
 			},
 			includeLanguages = {
@@ -88,7 +93,6 @@ return {
 				templ = "html",
 				htmlangular = "html",
 				gotmpl = "html",
-				go = "html",
 			},
 		},
 	},

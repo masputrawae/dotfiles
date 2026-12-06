@@ -1,11 +1,15 @@
-vim.g.netrw_liststyle = 3
+vim.g.netrw_liststyle = 1
 vim.g.netrw_banner = 0
-vim.g.netrw_winsize = 20
-vim.g.netrw_browse_split = 0
 vim.g.netrw_altfile = 1
+vim.g.netrw_sort_by = "name"
+vim.g.netrw_sort_direction = "normal"
 
-vim.keymap.set("n", "<leader>e", ":Lexplore<cr>", { silent = true })
+vim.keymap.set("n", "<leader>e", ":Explore<cr>", { silent = true })
 
+-- vim.g.netrw_winsize = 20
+-- vim.g.netrw_browse_split = 0
+
+--[[
 vim.api.nvim_create_autocmd("FileType", {
 	pattern = "netrw",
 	callback = function()
@@ -52,3 +56,4 @@ vim.api.nvim_create_autocmd("FileType", {
 		end, { buffer = true, silent = true, noremap = true, desc = "Create file in previous window" })
 	end,
 })
+]]

@@ -8,12 +8,14 @@ return {
 		"gotmpl",
 		"htmlangular",
 		"htmldjango",
-		"javascriptreact",
 		"less",
 		"sass",
 		"scss",
 		"svelte",
+		"javascriptreact",
 		"typescriptreact",
+		"javascript",
+		"typescript",
 		"vue",
 		"templ",
 	},
@@ -27,5 +29,9 @@ return {
 		showAbbreviationSuggestions = true,
 		showExpandedAbbreviation = "always",
 		showSuggestionsAsSnippets = true,
+
+		init_options = {
+			html = { options = { ["bem.enabled"] = true } },
+		},
 	},
 }
