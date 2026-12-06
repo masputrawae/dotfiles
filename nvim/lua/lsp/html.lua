@@ -4,7 +4,7 @@ capabilities.textDocument.completion.completionItem.snippetSupport = true
 ---@type vim.lsp.Config
 return {
 	cmd = { "vscode-html-language-server", "--stdio" },
-	filetypes = { "html", "templ", "gotmpl" },
+	filetypes = { "html", "javascript", "typescript", "javascriptreact", "typescriptreact", "templ", "gotmpl" },
 	capabilities = capabilities,
 	init_options = {
 		provideFormatter = true,

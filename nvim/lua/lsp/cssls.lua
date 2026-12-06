@@ -13,7 +13,17 @@ return {
 		end
 		return vim.lsp.rpc.start({ cmd, "--stdio" }, dispatchers)
 	end,
-	filetypes = { "css", "scss", "less" },
+	filetypes = {
+		"css",
+		"scss",
+		"less",
+		"javascript",
+		"typescript",
+		"javascriptreact",
+		"typescriptreact",
+		"html",
+		"templ",
+	},
 	init_options = {
 		provideFormatter = true,
 		embeddedLanguages = {
@@ -22,7 +32,7 @@ return {
 			javascript = true,
 			typescript = true,
 		},
-		configurationSection = { "css", "html", "javascript", "typescript" },
+		configurationSection = { "css", "html", "html", "templ", "javascript", "typescript" },
 	}, -- needed to enable formatting capabilities
 	root_markers = { "package.json", ".git" },
 	capabilities = capabilities,
