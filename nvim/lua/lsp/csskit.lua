@@ -5,16 +5,14 @@ capabilities.textDocument.completion.completionItem.snippetSupport = true
 return {
 	cmd = { "csskit", "lsp" },
 	capabilities = capabilities,
-	filetypes = { "css", "html", "javascript", "typescript", "typescriptreact", "javascriptreact" },
-	root_markers = { "package.json", ".git" },
+	filetypes = { "css", "html" },
+	root_markers = { "package.json", ".git", "go.mod", "go.sum" },
 	init_options = {
 		provideFormatter = true,
 		embeddedLanguages = {
 			html = true,
 			css = true,
-			javascript = true,
-			typescript = true,
 		},
-		configurationSection = { "css", "html", "javascript", "typescript" },
+		configurationSection = { "css", "html" },
 	},
 }

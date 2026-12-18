@@ -17,22 +17,14 @@ return {
 		"css",
 		"scss",
 		"less",
-		"javascript",
-		"typescript",
-		"javascriptreact",
-		"typescriptreact",
-		"html",
-		"templ",
 	},
 	init_options = {
 		provideFormatter = true,
 		embeddedLanguages = {
 			html = true,
 			css = true,
-			javascript = true,
-			typescript = true,
 		},
-		configurationSection = { "css", "html", "html", "templ", "javascript", "typescript" },
+		configurationSection = { "css", "html", "html", "templ" },
 	}, -- needed to enable formatting capabilities
 	root_markers = { "package.json", ".git" },
 	capabilities = capabilities,

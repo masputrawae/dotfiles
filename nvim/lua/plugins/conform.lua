@@ -13,6 +13,7 @@ return {
 			markdown = { "prettier" },
 			go = { "goimports", "gofmt" },
 			lua = { "stylua" },
+			templ = { "templ" },
 		},
 
 		format_on_save = function()

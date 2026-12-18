@@ -20,6 +20,7 @@ return {
 				enabled = true,
 				showOnInterfaceMethods = true,
 				showOnAllClassMethods = true,
+				checkJs = true,
 			},
 		},
 	},

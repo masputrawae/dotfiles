@@ -29,7 +29,7 @@ hl.monitor({
 local terminal = "kitty"
 local fileManager = "dolphin"
 local menu = "hyprlauncher"
-local browser = "firefox"
+local browser = "brave"
 local obsidian = "obsidian"
 
 -------------------

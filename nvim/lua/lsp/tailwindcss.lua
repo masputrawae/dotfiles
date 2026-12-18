@@ -78,13 +78,20 @@ return {
 			},
 			experimental = {
 				classRegex = {
+					-- this.className = "flex"
+					[=[\.className\s*=\s*["'`]([^"'`]*)["'`]]=],
+
+					-- this.className = cn("flex", ...)
+					{
+						[=[\.className\s*=\s*cn\(([^)]*)\)]=],
+						[=[["'`]([^"'`]*)["'`]]=],
+					},
+
 					-- this.classList.add("...")
 					[[\.classList\.add\s*\(\s*["'`]([^"'`]*)["'`]\s*\)]],
 
 					-- this.classList.toggle("...", ...)
 					[[\.classList\.toggle\s*\(\s*["'`]([^"'`]*)["'`]\s*(?:,\s*[^)]*)?\)]],
-
-					-- Tambahkan pola khusus proyek di sini bila perlu.
 				},
 			},
 			includeLanguages = {

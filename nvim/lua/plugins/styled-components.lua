@@ -1,3 +1,5 @@
+return {}
+--[[
 return {
 	{
 		"crafts69guy/styled-components.nvim",
@@ -42,3 +44,4 @@ return {
 		end,
 	},
 }
+]]
