@@ -75,17 +75,18 @@ return {
 				"class:list",
 				"classList",
 				"ngClass",
+				"classList",
 			},
 			experimental = {
 				classRegex = {
-					-- this.className = "flex"
-					[=[\.className\s*=\s*["'`]([^"'`]*)["'`]]=],
-
-					-- this.className = cn("flex", ...)
+					-- {{ classList "..." }}
 					{
-						[=[\.className\s*=\s*cn\(([^)]*)\)]=],
-						[=[["'`]([^"'`]*)["'`]]=],
+						[==[{{-?\s*(?:\$[\w]+\s*:=\s*)?classList\b([\s\S]*?)}}]==],
+						[=[["'`]([^"'`]+)["'`]]=],
 					},
+
+					-- this.className = "..."
+					[=[\.className\s*=\s*["'`]([^"'`]*)["'`]]=],
 
 					-- this.classList.add("...")
 					[[\.classList\.add\s*\(\s*["'`]([^"'`]*)["'`]\s*\)]],
